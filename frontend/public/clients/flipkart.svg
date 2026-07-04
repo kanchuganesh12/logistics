@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" width="200" height="48">
+  <rect x="4" y="10" width="26" height="28" rx="3" fill="#2874F0"/>
+  <path d="M11 18h12v3H11zM11 24h8v2h-8z" fill="#FFE11B"/>
+  <text x="38" y="33" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" font-style="italic" fill="#2874F0">Flipkart</text>
+  <text x="39" y="42" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="600" fill="#FFB800">Explore Plus</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" width="200" height="48">
+  <path d="M8 30l14-8 14 8-14 6z" fill="#C8102E"/>
+  <path d="M8 24l14-8 14 8-14 8z" fill="#E4002B"/>
+  <path d="M22 16v10" stroke="#fff" stroke-width="1.5"/>
+  <text x="44" y="26" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#C8102E">India Post</text>
+  <text x="44" y="38" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="500" fill="#5B6779">Dak Seva Jan Seva</text>
+</svg>

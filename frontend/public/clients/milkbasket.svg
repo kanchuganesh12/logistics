@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" width="200" height="48">
+  <path d="M16 12h12l-2 6 3 4v14a2 2 0 0 1-2 2h-10a2 2 0 0 1-2-2V22l3-4z" fill="#00B9C7"/>
+  <rect x="17" y="24" width="10" height="6" fill="#fff" opacity="0.85"/>
+  <text x="40" y="31" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#12324B">milk<tspan fill="#00B9C7">basket</tspan></text>
+</svg>
